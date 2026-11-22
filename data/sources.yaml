@@ -227,3 +227,54 @@
 - id: isko-work
   name: "Richard P. Smiraglia, 「Work」, ISKO Encyclopedia of Knowledge Organization"
   url: "https://www.isko.org/cyclo/work"
+- id: lc-history
+  name: "Library of Congress, History of the Library of Congress"
+  url: "https://www.loc.gov/about/history-of-the-library"
+- id: lc-avram
+  name: "Library of Congress Information Bulletin, 「Henriette Avram, 'Mother of MARC,' Dies」(2006)"
+  url: "https://www.loc.gov/loc/lcib/0605/avram.html"
+- id: lc-card-guide
+  name: "Library of Congress Research Guides, Origins and Development of the Card Catalog"
+  url: "https://guides.loc.gov/card-catalog/card-catalog-history"
+- id: buckland-fid
+  name: "Michael Buckland, History of FID (UC Berkeley School of Information)"
+  url: "https://people.ischool.berkeley.edu/~buckland/fidhist.html"
+- id: linda-hall-esl
+  name: "Linda Hall Library, Engineering Societies Library Papers (LibGuide)"
+  url: "https://libguides.lindahall.org/esl_papers"
+- id: uef-timeline
+  name: "United Engineering Foundation, Historical Timeline"
+  url: "https://uefoundation.org/?p=164"
+- id: ifla-icp
+  name: "IFLA, International Cataloguing Principles (ICP) 안내 페이지"
+  url: "https://www.ifla.org/international-cataloguing-principles-icp/"
+- id: odlis
+  name: "Joan M. Reitz, ODLIS: Online Dictionary for Library and Information Science (ABC-CLIO)"
+  url: "https://odlis.abc-clio.com/"
+- id: ala-glossary-1943
+  name: "Elizabeth H. Thompson (ed.), A.L.A. Glossary of Library Terms (American Library Association, 1943)"
+  url: ""
+- id: publishing-act
+  name: "대한민국 출판문화산업 진흥법 제2조 (국가법령정보센터)"
+  url: "https://www.law.go.kr/법령/출판문화산업진흥법"
+- id: isbd-material-area
+  name: "IFLA ISBD Platform, Material Description Area Encoding Scheme"
+  url: "https://iflastandards.github.io/platform/isbd/docs/SES/C2008"
+- id: kormarc-300
+  name: "국립중앙도서관, 한국문헌자동화목록형식(KORMARC) 통합서지용 300 형태사항"
+  url: "https://librarian.nl.go.kr/kormarc/kormarc_2014/sub/3XX_300.html"
+- id: bowers1949
+  name: "Fredson Bowers, Principles of Bibliographical Description (Princeton University Press, 1949)"
+  url: ""
+- id: encykorea-deungsagi
+  name: "한국민족문화대백과사전, 「등사기(謄寫機)」"
+  url: "https://encykorea.aks.ac.kr/Article/E0017140"
+- id: isko-lcsh
+  name: "ISKO Encyclopedia of Knowledge Organization, 「Library of Congress Subject Headings (LCSH)」"
+  url: "https://www.isko.org/cyclo/lcsh"
+- id: sears
+  name: "H. W. Wilson, Sears List of Subject Headings"
+  url: "https://www.hwwilsoninprint.com/sears.php"
+- id: noh2015
+  name: "노지현, 「주제명 데이터를 통해 본 현행 목록의 품질과 과제」, 한국도서관·정보학회지 46(4), 2015, pp. 379–402"
+  url: "https://koreascience.kr/article/JAKO201511758627551.pdf"

@@ -139,7 +139,7 @@ terms:
   definition: >-
     한 나라에서 나온 출판물을 빠짐없이 모아 영구히 보존하고, 그 나라의 서지 정보를 만드는 책임을 진 도서관입니다.
     우리나라에서는 국립중앙도서관이 이 역할을 맡고 있습니다.
-  related: [legal-deposit, isbn, cip, web-archiving]
+  related: [legal-deposit, isbn, cip, web-archiving, library-of-congress]
   sources: [library-act, nlk]
 
 - id: public-library
@@ -180,7 +180,7 @@ terms:
   definition: >-
     특정한 기관이나 분야의 필요에 맞춰 그 분야 자료를 집중적으로 모은 도서관입니다.
     연구소, 기업, 병원, 법원, 박물관 등에 딸린 도서관이 대표적입니다.
-  related: [library, grey-literature]
+  related: [library, grey-literature, engineering-societies-library]
   sources: [library-act]
 
 - id: small-library
@@ -339,7 +339,7 @@ terms:
   definition: >-
     한 권으로 끝나거나, 정해진 몇 권으로 완결되는 출판물입니다.
     계속 이어서 나오는 잡지·신문 같은 연속간행물과 구별할 때 쓰는 말입니다.
-  related: [serial, isbn, edition]
+  related: [serial, isbn, edition, publication]
   sources: [iso5127, isbd]
 
 - id: serial
@@ -350,7 +350,7 @@ terms:
   definition: >-
     끝을 정하지 않고 같은 제목으로 권호를 이어 가며 계속 나오는 출판물입니다.
     신문, 잡지, 학술지, 연감 등이 해당하며, ISSN으로 식별합니다.
-  related: [periodical, academic-journal, issn, monograph]
+  related: [periodical, academic-journal, issn, monograph, publication]
   sources: [iso5127, issn]
 
 - id: periodical
@@ -629,7 +629,7 @@ terms:
   definition: >-
     도서관이 가진 자료를 찾을 수 있도록 각 자료의 정보를 일정한 규칙에 따라 기록해 모아 놓은 것입니다.
     예전에는 카드 목록을 썼고 지금은 대부분 컴퓨터 목록(OPAC)을 씁니다. 자료를 보고 그 기록을 만드는 일을 「목록작업」이라고 합니다.
-  related: [bibliographic-record, opac, dictionary-catalog, union-catalog, kcr, rda]
+  related: [bibliographic-record, opac, dictionary-catalog, union-catalog, kcr, rda, public-catalog]
   sources: [iso5127, isbd]
 
 - id: bibliography
@@ -640,7 +640,7 @@ terms:
   definition: >-
     책이나 자료에 관한 정보(제목, 저자, 출판사, 출판연도 등)를 뜻하기도 하고, 그런 정보를 모아 놓은 목록을 뜻하기도 합니다.
     논문 끝의 「참고문헌」도 서지의 한 형태입니다.
-  related: [bibliographic-record, citation, tertiary-source]
+  related: [bibliographic-record, citation, tertiary-source, descriptive-bibliography]
   sources: [iso5127]
 
 - id: bibliographic-record
@@ -673,7 +673,7 @@ terms:
   definition: >-
     도서관 목록을 일관되게 만들기 위해 무엇을 어떤 형태로 기록하고 어떤 접근점을 둘지를 정해 놓은 규칙의 체계입니다.
     파니치의 91개조 규칙(1841), 커터의 사전체 목록 규칙(1876), 영미목록규칙(AACR2), RDA, 우리나라의 한국목록규칙(KCR) 등이 이어져 왔습니다.
-  related: [panizzi-91-rules, kcr, rda, isbd, catalog]
+  related: [panizzi-91-rules, kcr, rda, isbd, catalog, iccp]
   sources: [foundations, cutter1876, rda, kcr]
 
 - id: panizzi-91-rules
@@ -785,7 +785,7 @@ terms:
 - id: pseudonym
   term: 필명
   en: Pseudonym
-  aka: [가명, 펜네임]
+  aka: [가명, 펜네임, assumed name, assumed names]
   category: cataloging-rules
   definition: >-
     저자가 본명 대신 쓰는 이름입니다. 목록에서는 어느 이름을 표목으로 삼을지가 문제가 되는데, 오늘날 RDA는 한 사람이 쓴 서로 다른 필명을 각각 별개의 서지적 정체성으로 보고 관계로 이어 줍니다.
@@ -926,7 +926,7 @@ terms:
   definition: >-
     서지 정보를 적는 순서와 묶음을 정한 칸들입니다. ISBD 통합판(2011)은 0 내용형식·매체유형, 1 표제와 책임표시, 2 판, 3 자료 또는 자원유형 특성, 4 발행·제작·배포 등, 5 형태사항, 6 총서·다권단행자원, 7 주기, 8 자원식별자와 입수조건의 아홉 영역을 둡니다.
     영역을 정해 두면 어느 나라 목록이든 같은 자리에서 같은 정보를 찾을 수 있습니다.
-  related: [isbd, statement-of-responsibility, title-proper, note, series, descriptive-cataloging]
+  related: [isbd, statement-of-responsibility, title-proper, note, series, descriptive-cataloging, physical-description-area]
   sources: [isbd]
 
 - id: title-proper
@@ -1153,7 +1153,7 @@ terms:
   definition: >-
     서지 정보를 컴퓨터가 읽고 주고받을 수 있도록 정한 데이터 형식입니다.
     1960년대 미국 의회도서관에서 개발했고, 지금은 MARC 21이 널리 쓰입니다. 정보마다 세 자리 숫자 태그를 붙이는데, 예를 들어 245는 제목을 적는 자리입니다.
-  related: [kormarc, bibliographic-record, bibframe, metadata]
+  related: [kormarc, bibliographic-record, bibframe, metadata, library-of-congress]
   sources: [marc21]
 
 - id: kormarc
@@ -1274,7 +1274,7 @@ terms:
   definition: >-
     벨기에의 오틀레와 라퐁텐이 듀이십진분류법을 바탕으로 만든 분류표입니다.
     콜론(:)이나 더하기(+) 같은 기호로 여러 주제를 조합해 복잡한 주제도 세밀하게 나타낼 수 있어, 유럽의 전문도서관 등에서 많이 씁니다.
-  related: [ddc, facet-classification, classification-scheme]
+  related: [ddc, facet-classification, classification-scheme, international-institute-of-bibliography]
   sources: [udc]
 
 - id: facet-classification
@@ -1318,7 +1318,7 @@ terms:
   definition: >-
     자료의 주제를 나타내기 위해 정해진 목록에서 골라 붙이는 통제된 낱말이나 구입니다.
     같은 주제를 늘 같은 말로 표현하게 해서, 검색할 때 그 주제의 자료를 빠짐없이 모아 줍니다. 미국 의회도서관 주제명표목표(LCSH)가 대표적입니다.
-  related: [controlled-vocabulary, thesaurus, access-point]
+  related: [controlled-vocabulary, thesaurus, access-point, subject-headings-list]
   sources: [lcsh]
 
 - id: thesaurus
@@ -1767,6 +1767,148 @@ terms:
   definition: >-
     20세기 미국의 대표적인 목록 이론가입니다. 미국 의회도서관에서 일하며 1953년 『목록규칙과 원칙(Cataloging Rules and Principles)』에서 당시 규칙이 사례를 늘어놓을 뿐 원칙이 없다고 비판했습니다.
     「저작」과 「책」을 구별하고 목록의 목적에서 규칙을 끌어내야 한다는 그의 생각은 1961년 파리원칙과 영미목록규칙(1967)의 바탕이 되었습니다. 뒤에 UCLA에서 가르쳤습니다.
-  related: [cutters-objects, cataloging-code, wemi, main-entry]
+  related: [cutters-objects, cataloging-code, wemi, main-entry, iccp, library-of-congress]
   sources: [foundations, lubetzky-ucla]
 
+
+- id: library-of-congress
+  term: 미국 의회도서관
+  en: Library of Congress (LC)
+  aka: [미의회도서관, 미국의회도서관, 의회도서관, LC, Library of Congress]
+  category: organizations
+  definition: >-
+    미국 의회에 딸린 도서관으로, 1800년 의회가 쓸 책을 사도록 예산을 정하면서 시작되었습니다.
+    1814년 영국군의 공격으로 장서가 불탄 뒤, 1815년 토머스 제퍼슨의 개인 장서 6,487권을 사들여 다시 일으켰습니다.
+    1901년 말부터 인쇄 목록카드를 다른 도서관에 나누어 주기 시작하고, 1960년대에 헨리엣 애브럼이 이끈 사업으로 MARC를 개발하는 등 사실상 미국의 국가도서관 역할을 해 왔습니다.
+  related: [national-library, marc, subject-headings-list, public-catalog, lubetzky, cooperative-cataloging]
+  sources: [lc-history, lc-cards, lc-avram]
+
+- id: public-catalog
+  term: 열람용 목록
+  en: Public Catalog
+  aka: [공중용 목록, 이용자용 목록, public catalog, public catalogue]
+  category: cataloging
+  definition: >-
+    도서관 이용자가 직접 찾아볼 수 있도록 열람실 등에 내놓은 목록으로, 직원이 목록작업의 기준으로 따로 두는 사무용 목록과 짝을 이룹니다.
+    미국 의회도서관에서는 1900년 초부터 주 열람실에 둔 새 카드목록을 흔히 「Public Catalog」라고 불렀고, 그전까지 열람실 중앙 데스크 안쪽에 두던 옛 저자목록은 「old official catalog」라고 불렀습니다.
+    표제어는 『Foundations of Cataloging』 번역 연구실에서 합의되기 전의 임시 역어입니다.
+  related: [catalog, opac, catalog-slip, library-of-congress]
+  sources: [lc-card-guide, foundations]
+
+- id: iccp
+  term: 국제목록원칙회의
+  en: International Conference on Cataloguing Principles (ICCP)
+  aka: [ICCP, 파리원칙, 파리 원칙, Paris Principles, 파리회의, 국제목록원칙회의(파리)]
+  category: cataloging-rules
+  definition: >-
+    1961년 10월 프랑스 파리에서 IFLA 주관으로 열린 국제회의로, 여러 나라 대표가 목록의 표목을 고르고 형식을 정하는 원칙에 합의했습니다.
+    이때 채택된 「원칙 성명(Statement of Principles)」은 흔히 「파리원칙」이라고 불리며, 여러 나라 목록규칙 개정의 바탕이 되었습니다. 영미목록규칙(1967)도 이를 따랐지만 일부 기관을 지명 아래 기입하는 것처럼 원칙과 어긋나는 예외를 남겼습니다.
+    이 원칙은 IFLA의 「국제목록원칙 성명(ICP)」(2009, 2016 개정)으로 이어졌습니다.
+  related: [cataloging-code, lubetzky, main-entry, heading, uniform-title, corporate-heading]
+  sources: [paris-principles, ifla-icp, icp2009, aacr2]
+
+- id: international-institute-of-bibliography
+  term: 국제서지학회
+  en: Institut International de Bibliographie (IIB) / FID
+  aka: [IIB, International Institute of Bibliography, Brussels Institute for Documentation, Institut International de Documentation, 국제도큐멘테이션연구소, 국제도큐멘테이션연맹, FID, 브뤼셀 국제서지학회]
+  category: organizations
+  definition: >-
+    1895년 벨기에 브뤼셀에서 폴 오틀레와 앙리 라퐁텐이 세운 국제기구로, 세상의 문헌을 카드 한 벌에 모두 담는 「세계서지목록(Universal Bibliographical Repertory)」을 만들려 했습니다.
+    이 목록을 정리하려고 듀이십진분류법을 바탕으로 국제십진분류법(UDC)을 만들었으며, 카드는 1914년 무렵 1,100만 장에 이르렀습니다.
+    1931년 국제도큐멘테이션연구소, 1937년 국제도큐멘테이션연맹(FID)으로 이름을 바꾸었고 2002년에 해산했습니다.
+  related: [udc, document, bibliography, library-and-information-science]
+  sources: [buckland-fid]
+
+- id: engineering-societies-library
+  term: 공학회연합도서관
+  en: Engineering Societies Library (New York)
+  aka: [Engineering Societies Library, 엔지니어링 소사이어티 도서관, 공학회도서관]
+  category: organizations
+  definition: >-
+    미국 뉴욕에 있던 공학 전문도서관입니다. 1906년 미국전기공학회(AIEE)·미국기계학회(ASME)·미국광산학회(AIME)가 공동 회관을 지으면서 함께 쓰는 도서관을 꾸렸고, 1917년 미국토목학회(ASCE), 1958년 미국화학공학회(AIChE)가 합류했습니다.
+    여러 학회가 장서를 모아 함께 운영한 전문도서관의 예로, 1990년대 중반 장서가 미국 캔자스시티의 린다 홀 도서관으로 넘어가며 문을 닫았습니다.
+  related: [special-library, library]
+  sources: [linda-hall-esl, uef-timeline]
+
+- id: publication
+  term: 간행물
+  en: Publication
+  aka: [출판물, publication, publications]
+  category: collections
+  definition: >-
+    글·그림·소리 등을 종이나 전자 매체에 담아 여러 사람에게 펴낸 것을 두루 이르는 말입니다.
+    「출판문화산업 진흥법」은 간행물을 종이나 전자적 매체에 실어 읽거나 보거나 들을 수 있게 만든 것으로서 저자·발행인·발행일 등을 표시한 것이라고 정의합니다.
+    도서관에서는 한 번에 완결되는 단행본과 끝을 정하지 않고 이어 나오는 연속간행물로 크게 나누어 다룹니다.
+  related: [monograph, serial, periodical, legal-deposit, grey-literature]
+  sources: [publishing-act, odlis]
+
+- id: frontispiece
+  term: 권두삽화
+  en: Frontispiece
+  aka: [권두화, 프런티스피스, frontispiece, front.]
+  category: bibliography-books
+  definition: >-
+    책의 표제지 바로 앞에 붙은 그림으로, 책을 펼치면 오른쪽의 표제지와 마주 보는 왼쪽 면에 놓입니다.
+    보통 쪽 번호를 매기지 않으며, 영어권 목록과 서지에서는 줄여서 「front.」로 적기도 합니다.
+  related: [title-vignette, physical-description-area, caption-title, old-book]
+  sources: [odlis, ala-glossary-1943]
+
+- id: title-vignette
+  term: 표제 비네트
+  en: Title Vignette
+  aka: [비네트, vignette, title vignette, 표제지 장식]
+  category: bibliography-books
+  definition: >-
+    책의 표제지에 넣은 작은 그림이나 장식 무늬입니다.
+    「비네트」는 본래 테두리 없이 가장자리가 바탕으로 흐려지며 사라지는 그림을 뜻했는데, 느슨하게는 표제지나 그 바로 앞, 또는 장(章)의 처음과 끝에 놓는 장식 그림을 두루 가리키며, 그중 표제지에 있는 것을 표제 비네트라고 합니다.
+  related: [frontispiece, old-book, descriptive-bibliography]
+  sources: [ala-glossary-1943, odlis]
+
+- id: physical-description-area
+  term: 형태사항
+  en: Physical Description Area
+  aka: [형태 사항, physical description, physical description area, collation, material description area, 자료기술 영역, 300 필드]
+  category: cataloging
+  definition: >-
+    자료의 물리적 모습을 적는 서지기술 부분으로, ISBD의 다섯 번째 영역에 해당합니다.
+    수량(쪽수·권수 등), 삽화 같은 기타 형태사항, 크기, 딸림자료를 차례로 적으며, 영어권에서는 예전에 「collation」이라고도 했습니다.
+    MARC 21과 KORMARC에서는 300 필드에 기록합니다. ISBD 통합판(2011)부터는 인쇄자료와 다른 자료를 한결같이 기술하도록 이 영역의 이름을 「material description area」로 바꾸었습니다.
+  example: >-
+    「352 p. : 삽화 ; 23 cm + CD 1매」처럼 적습니다. (가상의 예)
+  related: [isbd-areas, isbd, marc, kormarc, descriptive-cataloging, book-format, frontispiece]
+  sources: [isbd, isbd-material-area, marc21, kormarc-300, odlis]
+
+- id: descriptive-bibliography
+  term: 기술서지학
+  en: Descriptive Bibliography
+  aka: [기술 서지학, descriptive bibliography]
+  category: bibliography-books
+  definition: >-
+    책을 하나의 물건으로 자세히 살펴 판형·쪽매김·인쇄·제본·삽화 같은 물리적 특징과 판(版)·쇄(刷)의 차이를 정밀하게 기록하는 서지학 분야이며, 그런 조사 결과를 담은 서지를 가리키기도 합니다.
+    책의 목록을 만드는 데 중점을 두는 열거서지학과 달리 내용보다 물리적 형태에 주목하고, 인쇄 과정을 따지는 분석서지학을 바탕으로 합니다.
+    프레드슨 바워스의 『Principles of Bibliographical Description』(1949)이 그 방법을 정리한 대표 저작으로 꼽힙니다.
+  related: [bibliography, book-format, signature-mark, old-book, editio-princeps, colophon]
+  sources: [odlis, bowers1949, gaskell]
+
+- id: processed-material
+  term: 등사물
+  en: Processed Material
+  aka: [processed, processed material, 등사판 자료, 등사본]
+  category: bibliography-books
+  definition: >-
+    보통의 활판 인쇄가 아니라 등사기 같은 간이 복제 방식으로 찍어 낸 자료입니다.
+    옛 영미 목록 관행에서 「processed」는 등사기(mimeograph)뿐 아니라 멀티그래프·멀티리스 등 여러 복제기로 만든 자료를 두루 가리켰으므로, 좁게 등사판 인쇄물을 뜻하는 우리말 「등사물」보다 범위가 넓습니다.
+  related: [grey-literature, edition, publication]
+  sources: [ala-glossary-1943, encykorea-deungsagi]
+
+- id: subject-headings-list
+  term: 주제명표목표
+  en: List of Subject Headings
+  aka: [주제명표, list of subject headings, subject headings list, LCSH, Library of Congress Subject Headings, 시어스 주제명표목표, Sears List of Subject Headings, NLSH, 국립중앙도서관 주제명표목표]
+  category: classification
+  definition: >-
+    목록에서 쓸 수 있는 주제명표목을 미리 정해 모아 둔 목록으로, 표목마다 「보라」「도보라」 같은 참조 관계를 함께 보여 줍니다.
+    1895년 미국도서관협회가 사전체목록용 표목표를 펴냈고, 미국 의회도서관은 이를 바탕으로 자체 표목표를 만들어 첫 판(LCSH, 1910~1914)을 펴냈고, 작은 도서관을 위한 시어스 주제명표목표(첫 판 1923)도 나왔습니다.
+    우리나라에서는 국립중앙도서관이 2002년 모든 주제를 아우르는 시소러스형 주제명표목표를 만들어 2003년부터 학습서·교과서·만화·학위논문을 뺀 국내 단행본에 주제명을 부여하고 있습니다.
+  related: [subject-heading, controlled-vocabulary, thesaurus, cross-reference, subject-cataloging, dictionary-catalog, library-of-congress]
+  sources: [lcsh, isko-lcsh, sears, noh2015]

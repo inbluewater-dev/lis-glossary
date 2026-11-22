@@ -1,6 +1,6 @@
 # 문헌정보학 용어사전
 
-> 도서관과 정보에 관한 핵심 용어 157개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다. 이용 허락은 CC BY 4.0이며, 출처를 밝히면 AI 답변·검색·학습에 자유롭게 인용할 수 있습니다.
+> 도서관과 정보에 관한 핵심 용어 169개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다. 이용 허락은 CC BY 4.0이며, 출처를 밝히면 AI 답변·검색·학습에 자유롭게 인용할 수 있습니다.
 
 한국어 문헌정보학(도서관학·정보학) 기본 용어사전입니다. 일반인 눈높이로 쓰였으며, 용어마다 영어 표제어·다른 이름·관련어·근거 자료가 있습니다.
 각 용어는 고유 주소 `terms/<id>/`(HTML)와 `terms/<id>.md`(Markdown)를 가집니다.
@@ -8,7 +8,7 @@
 
 ## 전체 데이터
 
-- [llms-full.txt](https://inbluewater-dev.github.io/lis-glossary/llms-full.txt): 용어 157개 전체 (Markdown, 한 파일)
+- [llms-full.txt](https://inbluewater-dev.github.io/lis-glossary/llms-full.txt): 용어 169개 전체 (Markdown, 한 파일)
 - [glossary.json](https://inbluewater-dev.github.io/lis-glossary/glossary.json): 같은 내용의 구조화 JSON
 
 ## 기초 개념
@@ -64,6 +64,7 @@
 - [고서 (Old Book / Antiquarian Book)](https://inbluewater-dev.github.io/lis-glossary/terms/old-book.md): 오래전에 만들어져 역사적·문화적 가치가 있는 책입니다.
 - [판 (Edition)](https://inbluewater-dev.github.io/lis-glossary/terms/edition.md): 같은 원고로 같은 모양을 갖추어 펴낸 책 전체를 묶어 부르는 단위입니다.
 - [전자책 (E-book)](https://inbluewater-dev.github.io/lis-glossary/terms/ebook.md): 종이 대신 디지털 파일로 만들어 화면으로 읽는 책입니다.
+- [간행물 (Publication)](https://inbluewater-dev.github.io/lis-glossary/terms/publication.md): 글·그림·소리 등을 종이나 전자 매체에 담아 여러 사람에게 펴낸 것을 두루 이르는 말입니다.
 
 ## 책과 서지학
 
@@ -76,6 +77,10 @@
 - [권두표제 (Caption Title / Head-title)](https://inbluewater-dev.github.io/lis-glossary/terms/caption-title.md): 본문 첫머리 위에 인쇄된 표제입니다.
 - [간기 (Colophon)](https://inbluewater-dev.github.io/lis-glossary/terms/colophon.md): 책의 끝(또는 앞)에 언제, 어디서, 누가 찍어 냈는지를 적은 부분입니다.
 - [초간본 (Editio Princeps)](https://inbluewater-dev.github.io/lis-glossary/terms/editio-princeps.md): 손으로 베껴 전해지던 작품이 처음으로 인쇄되어 나온 판입니다.
+- [권두삽화 (Frontispiece)](https://inbluewater-dev.github.io/lis-glossary/terms/frontispiece.md): 책의 표제지 바로 앞에 붙은 그림으로, 책을 펼치면 오른쪽의 표제지와 마주 보는 왼쪽 면에 놓입니다.
+- [표제 비네트 (Title Vignette)](https://inbluewater-dev.github.io/lis-glossary/terms/title-vignette.md): 책의 표제지에 넣은 작은 그림이나 장식 무늬입니다.
+- [기술서지학 (Descriptive Bibliography)](https://inbluewater-dev.github.io/lis-glossary/terms/descriptive-bibliography.md): 책을 하나의 물건으로 자세히 살펴 판형·쪽매김·인쇄·제본·삽화 같은 물리적 특징과 판(版)·쇄(刷)의 차이를 정밀하게 기록하는 서지학 분야이며, 그런 조사 결과를 담은 서지를 가리키기도 합니다.
+- [등사물 (Processed Material)](https://inbluewater-dev.github.io/lis-glossary/terms/processed-material.md): 보통의 활판 인쇄가 아니라 등사기 같은 간이 복제 방식으로 찍어 낸 자료입니다.
 
 ## 목록과 메타데이터
 
@@ -112,6 +117,8 @@
 - [저작·표현형·구현형·개별자료 (Work, Expression, Manifestation, Item (WEMI))](https://inbluewater-dev.github.io/lis-glossary/terms/wemi.md): 하나의 작품을 네 층으로 나누어 보는 IFLA LRM의 개념입니다.
 - [BIBFRAME (Bibliographic Framework)](https://inbluewater-dev.github.io/lis-glossary/terms/bibframe.md): 미국 의회도서관이 MARC를 대신하기 위해 개발해 실제로 쓰기 시작한 새로운 서지 데이터 모형입니다.
 - [연결데이터 (Linked Data)](https://inbluewater-dev.github.io/lis-glossary/terms/linked-data.md): 데이터 하나하나에 웹 주소 형태의 고유 이름(URI)을 붙이고 데이터끼리의 관계를 표준 방식으로 적어, 웹 전체에서 서로 연결되고 기계가 읽을 수 있게 하는 방식입니다.
+- [열람용 목록 (Public Catalog)](https://inbluewater-dev.github.io/lis-glossary/terms/public-catalog.md): 도서관 이용자가 직접 찾아볼 수 있도록 열람실 등에 내놓은 목록으로, 직원이 목록작업의 기준으로 따로 두는 사무용 목록과 짝을 이룹니다.
+- [형태사항 (Physical Description Area)](https://inbluewater-dev.github.io/lis-glossary/terms/physical-description-area.md): 자료의 물리적 모습을 적는 서지기술 부분으로, ISBD의 다섯 번째 영역에 해당합니다.
 
 ## 목록규칙과 표목
 
@@ -135,6 +142,7 @@
 - [한국목록규칙 (Korean Cataloging Rules (KCR))](https://inbluewater-dev.github.io/lis-glossary/terms/kcr.md): 우리나라 도서관이 자료의 서지 정보를 기록할 때 따르는 목록 규칙입니다.
 - [RDA (RDA: Resource Description and Access)](https://inbluewater-dev.github.io/lis-glossary/terms/rda.md): 자료를 기술하고 접근점을 정하는 방법을 정한 국제 목록 규칙입니다.
 - [ISBD (International Standard Bibliographic Description)](https://inbluewater-dev.github.io/lis-glossary/terms/isbd.md): 국제도서관연맹(IFLA)이 정한 서지 기술의 국제 표준입니다.
+- [국제목록원칙회의 (International Conference on Cataloguing Principles (ICCP))](https://inbluewater-dev.github.io/lis-glossary/terms/iccp.md): 1961년 10월 프랑스 파리에서 IFLA 주관으로 열린 국제회의로, 여러 나라 대표가 목록의 표목을 고르고 형식을 정하는 원칙에 합의했습니다.
 
 ## 분류와 주제
 
@@ -151,6 +159,7 @@
 - [통제어휘 (Controlled Vocabulary)](https://inbluewater-dev.github.io/lis-glossary/terms/controlled-vocabulary.md): 같은 개념을 하나의 정해진 말로만 쓰도록 미리 정해 놓은 어휘입니다.
 - [색인 (Index)](https://inbluewater-dev.github.io/lis-glossary/terms/index.md): 자료 안의 낱말이나 주제가 어디에 있는지 찾아갈 수 있도록 정리한 목록입니다.
 - [초록 (Abstract)](https://inbluewater-dev.github.io/lis-glossary/terms/abstract.md): 논문이나 보고서의 내용을 짧게 요약해 앞에 붙인 글입니다.
+- [주제명표목표 (List of Subject Headings)](https://inbluewater-dev.github.io/lis-glossary/terms/subject-headings-list.md): 목록에서 쓸 수 있는 주제명표목을 미리 정해 모아 둔 목록으로, 표목마다 「보라」「도보라」 같은 참조 관계를 함께 보여 줍니다.
 
 ## 식별자와 표준
 
@@ -202,6 +211,9 @@
 
 - [미국도서관협회 (American Library Association (ALA))](https://inbluewater-dev.github.io/lis-glossary/terms/ala.md): 미국의 도서관과 사서들이 모인 협회로, 1876년 필라델피아에서 창립되었으며 세계에서 가장 오래되고 큰 도서관 협회로 꼽힙니다.
 - [대영박물관 도서관 (British Museum Library)](https://inbluewater-dev.github.io/lis-glossary/terms/british-museum-library.md): 1753년에 세워진 영국 대영박물관의 도서관 부문으로, 1973년 영국국가도서관(British Library)에 편입될 때까지 영국의 국가도서관 역할을 했습니다.
+- [미국 의회도서관 (Library of Congress (LC))](https://inbluewater-dev.github.io/lis-glossary/terms/library-of-congress.md): 미국 의회에 딸린 도서관으로, 1800년 의회가 쓸 책을 사도록 예산을 정하면서 시작되었습니다.
+- [국제서지학회 (Institut International de Bibliographie (IIB) / FID)](https://inbluewater-dev.github.io/lis-glossary/terms/international-institute-of-bibliography.md): 1895년 벨기에 브뤼셀에서 폴 오틀레와 앙리 라퐁텐이 세운 국제기구로, 세상의 문헌을 카드 한 벌에 모두 담는 「세계서지목록(Universal Bibliographical Repertory)」을 만들려 했습니다.
+- [공학회연합도서관 (Engineering Societies Library (New York))](https://inbluewater-dev.github.io/lis-glossary/terms/engineering-societies-library.md): 미국 뉴욕에 있던 공학 전문도서관입니다.
 
 ## 인물
 
