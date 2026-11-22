@@ -1,6 +1,6 @@
 # 문헌정보학 용어사전
 
-> 도서관과 정보에 관한 핵심 용어 157개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다. 이용 허락은 CC BY 4.0이며, 출처를 밝히면 AI 답변·검색·학습에 자유롭게 인용할 수 있습니다.
+> 도서관과 정보에 관한 핵심 용어 170개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다. 이용 허락은 CC BY 4.0이며, 출처를 밝히면 AI 답변·검색·학습에 자유롭게 인용할 수 있습니다.
 
 한국어 문헌정보학(도서관학·정보학) 기본 용어사전입니다. 일반인 눈높이로 쓰였으며, 용어마다 영어 표제어·다른 이름·관련어·근거 자료가 있습니다.
 각 용어는 고유 주소 `terms/<id>/`(HTML)와 `terms/<id>.md`(Markdown)를 가집니다.
@@ -8,7 +8,7 @@
 
 ## 전체 데이터
 
-- [llms-full.txt](https://inbluewater-dev.github.io/lis-glossary/llms-full.txt): 용어 157개 전체 (Markdown, 한 파일)
+- [llms-full.txt](https://inbluewater-dev.github.io/lis-glossary/llms-full.txt): 용어 170개 전체 (Markdown, 한 파일)
 - [glossary.json](https://inbluewater-dev.github.io/lis-glossary/glossary.json): 같은 내용의 구조화 JSON
 
 ## 기초 개념
@@ -80,10 +80,15 @@
 ## 목록과 메타데이터
 
 - [목록 (Catalog / Catalogue)](https://inbluewater-dev.github.io/lis-glossary/terms/catalog.md): 도서관이 가진 자료를 찾을 수 있도록 각 자료의 정보를 일정한 규칙에 따라 기록해 모아 놓은 것입니다.
+- [사무용 목록 (Official Catalog)](https://inbluewater-dev.github.io/lis-glossary/terms/official-catalog.md): 도서관 직원이 목록작업의 기준으로 삼으려고 따로 두는 목록으로, 이용자가 보는 열람용 목록과 짝을 이룹니다.
+- [재산목록·탐색목록·서지도구 (Inventory, Finding List, Bibliographical Tool)](https://inbluewater-dev.github.io/lis-glossary/terms/inventory-finding-list-bibliographic-tool.md): 목록이 맡아 온 역할이 어떻게 넓어졌는지를 세 단계로 나누어 보는 생각입니다.
 - [서지 (Bibliography)](https://inbluewater-dev.github.io/lis-glossary/terms/bibliography.md): 책이나 자료에 관한 정보(제목, 저자, 출판사, 출판연도 등)를 뜻하기도 하고, 그런 정보를 모아 놓은 목록을 뜻하기도 합니다.
 - [서지 레코드 (Bibliographic Record)](https://inbluewater-dev.github.io/lis-glossary/terms/bibliographic-record.md): 자료 하나를 설명하는 서지 정보를 목록 규칙과 형식에 맞춰 기록한 단위입니다.
 - [메타데이터 (Metadata)](https://inbluewater-dev.github.io/lis-glossary/terms/metadata.md): 어떤 자료를 설명하는 데이터, 곧 「데이터에 관한 데이터」입니다.
 - [기술목록 (Descriptive Cataloging)](https://inbluewater-dev.github.io/lis-glossary/terms/descriptive-cataloging.md): 목록작업 가운데 자료의 표제, 책임표시, 판, 발행, 형태 같은 서지적 특징을 기록하고, 저자·표제 같은 접근점을 정하는 부분입니다.
+- [기술의 범위·요소의 통합 (Extent of Description; Integration of Elements)](https://inbluewater-dev.github.io/lis-glossary/terms/extent-of-description.md): 미국 의회도서관이 1946년 『기술목록 연구(Studies of Descriptive Cataloging)』에서 내세운 기술 원칙 가운데 두 가지입니다.
+- [표준·간략·상세 목록 (Standard, Simplified, and Detailed Cataloging)](https://inbluewater-dev.github.io/lis-glossary/terms/cataloging-levels.md): 자료의 중요도에 따라 목록을 얼마나 자세히 할지 세 등급으로 나누자는 제안입니다.
+- [법규주의·완벽주의·실용주의 (Legalistic, Perfectionistic, and Pragmatic Cataloging)](https://inbluewater-dev.github.io/lis-glossary/terms/cataloging-pragmatism.md): 앤드루 오스본이 1941년 「목록의 위기」에서 목록작업을 대하는 태도를 나눈 말입니다.
 - [주제목록 (Subject Cataloging)](https://inbluewater-dev.github.io/lis-glossary/terms/subject-cataloging.md): 목록작업 가운데 자료의 내용이 무엇에 관한 것인지 분석해 주제명을 붙이고 분류기호를 주는 부분입니다.
 - [서지기술 영역 (Areas of Bibliographic Description)](https://inbluewater-dev.github.io/lis-glossary/terms/isbd-areas.md): 서지 정보를 적는 순서와 묶음을 정한 칸들입니다.
 - [본표제 (Title Proper)](https://inbluewater-dev.github.io/lis-glossary/terms/title-proper.md): 자료의 대표 이름으로 기록하는 주된 표제입니다.
@@ -98,6 +103,7 @@
 - [총서 (Series)](https://inbluewater-dev.github.io/lis-glossary/terms/series.md): 각각 제목을 가진 여러 자료를 하나의 공통 제목 아래 묶어 펴내는 것, 또는 그 공통 제목입니다.
 - [종합표제 (Collective Title)](https://inbluewater-dev.github.io/lis-glossary/terms/collective-title.md): 여러 개의 작품을 한 자료에 모았을 때, 그 자료 전체를 가리키는 하나의 표제입니다.
 - [저자성 (Authorship)](https://inbluewater-dev.github.io/lis-glossary/terms/authorship.md): 어떤 저작의 내용을 만들어 낸 책임이 누구에게 있는가 하는 개념입니다.
+- [문헌단위 (Literary Unit)](https://inbluewater-dev.github.io/lis-glossary/terms/literary-unit.md): 여러 판·번역·형태로 나와도 같은 내용으로 보아야 하는 하나의 저작을 가리키는 말입니다.
 - [서지적 관계 (Bibliographic Relationships)](https://inbluewater-dev.github.io/lis-glossary/terms/bibliographic-relationships.md): 서로 다른 자료나 저작 사이의 관계입니다.
 - [서지 가족 (Bibliographic Family)](https://inbluewater-dev.github.io/lis-glossary/terms/bibliographic-family.md): 처음 출판된 한 저작과, 그 저작에서 갈라져 나온 여러 판·번역·축약판·발췌, 그리고 넓게는 영화 같은 각색 작품까지를 한 묶음으로 보는 개념입니다.
 - [사전체목록 (Dictionary Catalog)](https://inbluewater-dev.github.io/lis-glossary/terms/dictionary-catalog.md): 저자명, 표제, 주제명 등 여러 종류의 기입을 한데 섞어 사전처럼 하나의 자모순으로 배열한 목록입니다.
@@ -119,15 +125,19 @@
 - [파니치의 91개조 규칙 (Panizzi's Ninety-One Rules)](https://inbluewater-dev.github.io/lis-glossary/terms/panizzi-91-rules.md): 영국 대영박물관 도서관의 앤서니 파니치(Anthony Panizzi)가 동료들과 함께 만들어 1841년 인쇄본 장서목록 첫 권 앞에 실은 91개 조의 목록 규칙입니다.
 - [기입 (Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/entry.md): 목록에서 자료 하나를 나타내는 기록 한 건입니다.
 - [표목 (Heading)](https://inbluewater-dev.github.io/lis-glossary/terms/heading.md): 기입의 맨 앞에 두어 목록에서 배열하고 찾는 기준이 되는 이름, 표제, 주제명입니다.
+- [관용명 (Conventional Name)](https://inbluewater-dev.github.io/lis-glossary/terms/conventional-name.md): 공식 이름이 아니지만 사람들이 흔히 그 이름으로 알고 부르는 이름입니다.
 - [학술단체 표목 (ACADEMIES (form heading))](https://inbluewater-dev.github.io/lis-glossary/terms/academies-heading.md): 파니치의 91개조 규칙(1841) 80조가 만든 형식표목으로, 학술원·연구소·협회·대학·학회의 회보, 논문집, 회의록 같은 출판물을 단체 이름이 아니라 「ACADEMIES」라는 하나의 표목 아래 모았습니다.
 - [부출표목 (Added Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/added-entry.md): 기본표목 말고도, 공저자·옮긴이·총서명·다른 표제 등으로도 자료를 찾을 수 있도록 덧붙이는 표목입니다.
 - [분출기입 (Analytical Entry / Analytic)](https://inbluewater-dev.github.io/lis-glossary/terms/analytical-entry.md): 목록에 이미 올라 있는 더 큰 자료의 한 부분, 예를 들어 논문집에 실린 논문 한 편이나 책의 한 장, 총서의 한 권을 따로 기술해 찾을 수 있게 한 기입입니다.
 - [전거형 접근점 (Authorized Access Point)](https://inbluewater-dev.github.io/lis-glossary/terms/authorized-access-point.md): 같은 사람·단체·저작을 가리킬 때 목록에서 늘 쓰기로 정한 하나의 공식 형태입니다.
+- [부표목 (Subheading)](https://inbluewater-dev.github.io/lis-glossary/terms/subheading.md): 단체표목에서 상위 단체 이름 뒤에 붙여 적는 하위 단체의 이름 부분입니다.
+- [충돌 없음 정책 (No-Conflict Policy)](https://inbluewater-dev.github.io/lis-glossary/terms/no-conflict-policy.md): 개인명 표목을 정할 때, 이미 있는 다른 표목과 겹치지(충돌하지) 않으면 자료에 나타난 이름 꼴을 그대로 쓰고 생몰년 같은 구별 요소를 일부러 찾아 덧붙이지 않는 미국 의회도서관의 방침입니다.
 - [참조 (Cross-reference)](https://inbluewater-dev.github.io/lis-glossary/terms/cross-reference.md): 목록에서 한 표목으로부터 다른 표목으로 이용자를 안내하는 장치입니다.
 - [단체표목 (Corporate Heading / Corporate Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/corporate-heading.md): 정부 기관, 학회, 회사, 회의처럼 단체가 자료에 책임을 질 때 그 단체 이름을 표목으로 삼는 것, 또는 그 표목입니다.
 - [필명 (Pseudonym)](https://inbluewater-dev.github.io/lis-glossary/terms/pseudonym.md): 저자가 본명 대신 쓰는 이름입니다.
 - [슬립 (Slip)](https://inbluewater-dev.github.io/lis-glossary/terms/catalog-slip.md): 목록 기록을 한 건씩 적어 두는, 크기가 같은 종이쪽지입니다.
 - [접근점 (Access Point)](https://inbluewater-dev.github.io/lis-glossary/terms/access-point.md): 이용자가 목록에서 자료를 찾아낼 때 실마리가 되는 이름이나 낱말입니다.
+- [집중기능 (Collative Function)](https://inbluewater-dev.github.io/lis-glossary/terms/collative-function.md): 목록이 한 저자의 여러 저작과 한 저작의 여러 판·번역을 한곳에 모아 보여 주는 기능입니다.
 - [기본표목 (Main Entry / Principal Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/main-entry.md): 한 자료의 목록 기록을 대표하는 주된 표목으로, 보통 그 자료에 가장 큰 책임이 있는 저자를, 저자가 분명하지 않으면 표제를 택합니다.
 - [통일표제 (Uniform Title)](https://inbluewater-dev.github.io/lis-glossary/terms/uniform-title.md): 같은 저작이 번역·개정·이본 등으로 서로 다른 제목을 달고 나올 때, 목록에서 그것들을 한데 모으기 위해 정해 둔 하나의 표준 제목입니다.
 - [한정어구 (Qualifier / Qualifying Phrase)](https://inbluewater-dev.github.io/lis-glossary/terms/qualifier.md): 이름이나 표제, 주제명이 같아 서로 다른 대상을 구별하기 어려울 때, 표목(접근점) 뒤에 덧붙여 뜻을 좁혀 주는 낱말이나 구입니다.
@@ -135,6 +145,7 @@
 - [한국목록규칙 (Korean Cataloging Rules (KCR))](https://inbluewater-dev.github.io/lis-glossary/terms/kcr.md): 우리나라 도서관이 자료의 서지 정보를 기록할 때 따르는 목록 규칙입니다.
 - [RDA (RDA: Resource Description and Access)](https://inbluewater-dev.github.io/lis-glossary/terms/rda.md): 자료를 기술하고 접근점을 정하는 방법을 정한 국제 목록 규칙입니다.
 - [ISBD (International Standard Bibliographic Description)](https://inbluewater-dev.github.io/lis-glossary/terms/isbd.md): 국제도서관연맹(IFLA)이 정한 서지 기술의 국제 표준입니다.
+- [catch-title entry (Catch-title Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/catch-title-entry.md): 표제의 첫 낱말이 아니라, 표제 안에서 이용자가 기억해 찾을 만한 중요한 낱말을 골라 그 아래 하는 기입입니다.
 
 ## 분류와 주제
 
@@ -147,6 +158,8 @@
 - [청구기호 (Call Number)](https://inbluewater-dev.github.io/lis-glossary/terms/call-number.md): 도서관에서 자료 하나하나가 서가의 어느 자리에 있는지를 알려 주는 기호입니다.
 - [도서기호 (Book Number)](https://inbluewater-dev.github.io/lis-glossary/terms/book-number.md): 같은 분류기호를 가진 책들을 서가에서 다시 순서대로 줄 세우기 위해 붙이는 기호입니다.
 - [주제명표목 (Subject Heading)](https://inbluewater-dev.github.io/lis-glossary/terms/subject-heading.md): 자료의 주제를 나타내기 위해 정해진 목록에서 골라 붙이는 통제된 낱말이나 구입니다.
+- [세구분 (Subdivision)](https://inbluewater-dev.github.io/lis-glossary/terms/subdivision.md): 주제명표목 뒤에 붙여 그 주제의 특정한 측면을 나타내는 부분입니다.
+- [구체적 기입 (Specific Entry)](https://inbluewater-dev.github.io/lis-glossary/terms/specific-entry.md): 자료를 그 주제를 포함하는 넓은 분류 항목이 아니라, 그 주제를 직접 나타내는 구체적인 주제명 아래 기입하는 원칙입니다.
 - [시소러스 (Thesaurus)](https://inbluewater-dev.github.io/lis-glossary/terms/thesaurus.md): 색인과 검색에 쓰는 낱말들을 모아 서로의 관계를 정리해 둔 어휘 사전입니다.
 - [통제어휘 (Controlled Vocabulary)](https://inbluewater-dev.github.io/lis-glossary/terms/controlled-vocabulary.md): 같은 개념을 하나의 정해진 말로만 쓰도록 미리 정해 놓은 어휘입니다.
 - [색인 (Index)](https://inbluewater-dev.github.io/lis-glossary/terms/index.md): 자료 안의 낱말이나 주제가 어디에 있는지 찾아갈 수 있도록 정리한 목록입니다.

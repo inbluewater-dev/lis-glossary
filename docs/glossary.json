@@ -1,10 +1,10 @@
 {
   "name": "문헌정보학 용어사전",
   "name_en": "Korean Glossary of Library and Information Science",
-  "description": "도서관과 정보에 관한 핵심 용어 157개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.",
+  "description": "도서관과 정보에 관한 핵심 용어 170개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.",
   "url": "https://inbluewater-dev.github.io/lis-glossary/",
   "version": "1.7",
-  "updated": "2026-11-15",
+  "updated": "2026-11-22",
   "language": "ko",
   "license": {
     "name": "CC BY 4.0",
@@ -443,6 +443,51 @@
       "id": "isko-work",
       "name": "Richard P. Smiraglia, 「Work」, ISKO Encyclopedia of Knowledge Organization",
       "url": "https://www.isko.org/cyclo/work"
+    },
+    {
+      "id": "pettee1936",
+      "name": "Julia Pettee, 「The Development of Authorship Entry and the Formulation of Authorship Rules as Found in the Anglo-American Code」, Library Quarterly 6(3), 1936, pp. 270–290",
+      "url": ""
+    },
+    {
+      "id": "osborn1941",
+      "name": "Andrew D. Osborn, 「The Crisis in Cataloging」, Library Quarterly 11(4), 1941, pp. 393–411",
+      "url": ""
+    },
+    {
+      "id": "lc-studies-1946",
+      "name": "Library of Congress, Studies of Descriptive Cataloging: A Report to the Librarian of Congress by the Director of the Processing Department (1946)",
+      "url": ""
+    },
+    {
+      "id": "swank1947",
+      "name": "Raynard C. Swank, 「Studies of Descriptive Cataloging」 서평, College & Research Libraries 8(3), 1947, pp. 278–281",
+      "url": ""
+    },
+    {
+      "id": "lc-card-catalog-faq",
+      "name": "Library of Congress, Card Catalog: Frequently Asked Questions",
+      "url": "https://guides.loc.gov/card-catalog/frequently-asked-questions"
+    },
+    {
+      "id": "lc-shm-glossary",
+      "name": "Library of Congress, Subject Headings Manual — Glossary",
+      "url": "https://www.loc.gov/aba/publications/FreeSHM/Glossary.pdf"
+    },
+    {
+      "id": "lcri-22-17",
+      "name": "Library of Congress Rule Interpretations(LCRI) 22.17·22.18A — 개인명의 구별",
+      "url": ""
+    },
+    {
+      "id": "lc-csb8",
+      "name": "Library of Congress, Cataloging Service Bulletin no. 8 (1980) — Official Catalog",
+      "url": "https://loc.gov/cds/PDFdownloads/csb/CSB_008.pdf"
+    },
+    {
+      "id": "isko-cataloging",
+      "name": "Brian Dobreski, 「Anglo-American Library Cataloging」(2020), ISKO Encyclopedia of Knowledge Organization",
+      "url": "https://www.isko.org/cyclo/cataloging"
     }
   ],
   "terms": [
@@ -1640,6 +1685,59 @@
       ]
     },
     {
+      "id": "official-catalog",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/official-catalog/",
+      "term": "사무용 목록",
+      "en": "Official Catalog",
+      "aka": [
+        "공식 목록",
+        "official catalogue"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "도서관 직원이 목록작업의 기준으로 삼으려고 따로 두는 목록으로, 이용자가 보는 열람용 목록과 짝을 이룹니다. 미국 의회도서관의 사무용 목록은 직원만 쓰는 카드목록으로 수서와 목록작업에 쓰였으며, 표목의 근거가 되는 전거 기록도 함께 담았습니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "catalog",
+        "authority-control",
+        "catalog-slip"
+      ],
+      "sources": [
+        "lc-card-catalog-faq",
+        "lc-csb8",
+        "foundations"
+      ]
+    },
+    {
+      "id": "inventory-finding-list-bibliographic-tool",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/inventory-finding-list-bibliographic-tool/",
+      "term": "재산목록·탐색목록·서지도구",
+      "en": "Inventory, Finding List, Bibliographical Tool",
+      "aka": [
+        "재산목록",
+        "탐색목록",
+        "서지도구",
+        "inventory",
+        "finding list",
+        "bibliographical tool",
+        "목록의 발달 단계"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "목록이 맡아 온 역할이 어떻게 넓어졌는지를 세 단계로 나누어 보는 생각입니다. 『Foundations of Cataloging』에 실린 줄리아 페티(Julia Pettee)의 1936년 논문을 읽을 때 쓰는 구분입니다. 처음의 목록은 도서관이 무엇을 가졌는지 적어 두는 「재산목록」이었고, 이어 특정한 책을 찾아 주는 「탐색목록」이 되었으며, 다시 한 저작의 여러 판과 형태를 한데 모아 보여 주는 「서지도구」로 나아갔습니다. 페티는 근대 저자목록의 이런 원칙이 커터에게서 확립되었다고 보았습니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "catalog",
+        "literary-unit",
+        "cutters-objects",
+        "dictionary-catalog"
+      ],
+      "sources": [
+        "pettee1936",
+        "foundations"
+      ]
+    },
+    {
       "id": "bibliography",
       "url": "https://inbluewater-dev.github.io/lis-glossary/terms/bibliography/",
       "term": "서지",
@@ -1810,6 +1908,32 @@
       ]
     },
     {
+      "id": "conventional-name",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/conventional-name/",
+      "term": "관용명",
+      "en": "Conventional Name",
+      "aka": [
+        "관용 이름",
+        "conventional name"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "공식 이름이 아니지만 사람들이 흔히 그 이름으로 알고 부르는 이름입니다. 영미목록규칙 제2판(AACR2)과 RDA는 단체가 자기 나라 말의 참고자료에서 관용명으로 더 자주 불리면 그 이름을 표목으로 고르게 합니다. 페티는 1936년 논문에서, 표제면이 아니라 그 문헌의 내력에서 온 관용적인 이름을 저자표목 대신 쓰는 것도 같은 저작을 모으는 방법으로 들었습니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": "영국의 「Westminster Abbey」는 정식 이름인 「Collegiate Church of St. Peter in Westminster」 대신 관용명을 표목으로 씁니다.",
+      "related": [
+        "heading",
+        "corporate-heading",
+        "uniform-title",
+        "authorized-access-point"
+      ],
+      "sources": [
+        "aacr2",
+        "rda",
+        "pettee1936",
+        "foundations"
+      ]
+    },
+    {
       "id": "academies-heading",
       "url": "https://inbluewater-dev.github.io/lis-glossary/terms/academies-heading/",
       "term": "학술단체 표목",
@@ -1913,6 +2037,55 @@
       ]
     },
     {
+      "id": "subheading",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/subheading/",
+      "term": "부표목",
+      "en": "Subheading",
+      "aka": [
+        "subheading",
+        "하위 표목"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "단체표목에서 상위 단체 이름 뒤에 붙여 적는 하위 단체의 이름 부분입니다. 예를 들어 「United States. Dept. of State」에서 「Dept. of State」가 부표목입니다. 영미목록규칙 제2판(AACR2)은 이름만으로는 독립성이 약한 하위 단체나 정부 기관을 상위 단체의 부표목으로 적게 했고, MARC에서는 110 필드의 $b 하위 필드에 기록합니다. 주제명표목 뒤에 붙는 「세구분」과는 다른 말입니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "corporate-heading",
+        "subdivision",
+        "heading"
+      ],
+      "sources": [
+        "lc-shm-glossary",
+        "aacr2",
+        "marc21",
+        "foundations"
+      ]
+    },
+    {
+      "id": "no-conflict-policy",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/no-conflict-policy/",
+      "term": "충돌 없음 정책",
+      "en": "No-Conflict Policy",
+      "aka": [
+        "no conflict",
+        "충돌 없음",
+        "no-conflict"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "개인명 표목을 정할 때, 이미 있는 다른 표목과 겹치지(충돌하지) 않으면 자료에 나타난 이름 꼴을 그대로 쓰고 생몰년 같은 구별 요소를 일부러 찾아 덧붙이지 않는 미국 의회도서관의 방침입니다. 같은 이름의 표목이 이미 있어 충돌할 때에만 생몰년이나 완전한 이름을 더해 서로 구별합니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "authority-control",
+        "authorized-access-point",
+        "qualifier"
+      ],
+      "sources": [
+        "lcri-22-17",
+        "foundations"
+      ]
+    },
+    {
       "id": "cross-reference",
       "url": "https://inbluewater-dev.github.io/lis-glossary/terms/cross-reference/",
       "term": "참조",
@@ -1953,17 +2126,22 @@
         "미국식 관행",
         "독일식 관행",
         "American practice",
-        "German practice"
+        "German practice",
+        "저자 기능",
+        "주제 기능",
+        "author function",
+        "subject function"
       ],
       "category": "cataloging-rules",
       "category_name": "목록규칙과 표목",
-      "definition": "정부 기관, 학회, 회사, 회의처럼 단체가 자료에 책임을 질 때 그 단체 이름을 표목으로 삼는 것, 또는 그 표목입니다. 단체를 저자로 볼 것인가는 오래 논쟁거리였습니다. 파니치의 91개조 규칙은 의회·관청 같은 단체의 문서를 나라나 장소 이름 아래 기입하게 하고(9조), 학술원·연구소·협회·대학·학회 같은 학술단체의 출판물은 「학술단체(ACADEMIES)」라는 형식표목 아래 단체가 있는 나라와 도시 순으로 모았습니다(80조). 단체를 저자로 보는 생각은 주잇(1852)과 커터(1876)의 규칙을 거쳐 자리 잡았습니다. 커터는 1897년 『Library Journal』에서, 단체를 자기 학회지·회의록의 저자로 보는 「미국식 관행」이 그런 저작을 익명 저작처럼 표제의 첫 명사 아래 흩어 놓는 「독일식 관행」보다 낫다고 주장했습니다.",
+      "definition": "정부 기관, 학회, 회사, 회의처럼 단체가 자료에 책임을 질 때 그 단체 이름을 표목으로 삼는 것, 또는 그 표목입니다. 단체를 저자로 볼 것인가는 오래 논쟁거리였습니다. 파니치의 91개조 규칙은 의회·관청 같은 단체의 문서를 나라나 장소 이름 아래 기입하게 하고(9조), 학술원·연구소·협회·대학·학회 같은 학술단체의 출판물은 「학술단체(ACADEMIES)」라는 형식표목 아래 단체가 있는 나라와 도시 순으로 모았습니다(80조). 단체를 저자로 보는 생각은 주잇(1852)과 커터(1876)의 규칙을 거쳐 자리 잡았습니다. 커터는 1897년 『Library Journal』에서, 단체를 자기 학회지·회의록의 저자로 보는 「미국식 관행」이 그런 저작을 익명 저작처럼 표제의 첫 명사 아래 흩어 놓는 「독일식 관행」보다 낫다고 주장했습니다. 단체 이름은 그 단체가 펴낸 자료의 저자로서(「~가 낸」, 저자 기능)도, 그 단체를 다룬 자료의 주제로서(「~에 관한」, 주제 기능)도 표목에 쓰입니다.",
       "example": null,
       "related": [
         "heading",
         "academies-heading",
         "authorship",
-        "authority-control"
+        "authority-control",
+        "subheading"
       ],
       "sources": [
         "lehnus1972",
@@ -2038,6 +2216,34 @@
       "sources": [
         "rda",
         "iso5127"
+      ]
+    },
+    {
+      "id": "collative-function",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/collative-function/",
+      "term": "집중기능",
+      "en": "Collative Function",
+      "aka": [
+        "집중 기능",
+        "collative function",
+        "collocation",
+        "collocating function"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "목록이 한 저자의 여러 저작과 한 저작의 여러 판·번역을 한곳에 모아 보여 주는 기능입니다. 카드목록 시절에는 기본표목이 이 일을 맡았습니다. 커터가 목록의 둘째 목적으로 든 「모으기」(한 저자·주제·문학 형식의 자료를 모아 보여 주기)에서 비롯되었고, 한 저작의 여러 판·번역을 모으는 일은 뒤에 루베츠키와 파리원칙(1961)에서 분명해졌습니다. 영어 문헌에서는 흔히 「collocation」이라고 부릅니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "main-entry",
+        "cutters-objects",
+        "literary-unit",
+        "uniform-title",
+        "lubetzky"
+      ],
+      "sources": [
+        "cutter1891",
+        "paris-principles",
+        "foundations"
       ]
     },
     {
@@ -2226,10 +2432,97 @@
         "subject-cataloging",
         "isbd-areas",
         "catalog",
-        "access-point"
+        "access-point",
+        "extent-of-description"
       ],
       "sources": [
         "iso5127",
+        "foundations"
+      ]
+    },
+    {
+      "id": "extent-of-description",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/extent-of-description/",
+      "term": "기술의 범위·요소의 통합",
+      "en": "Extent of Description; Integration of Elements",
+      "aka": [
+        "기술의 범위",
+        "요소의 통합",
+        "extent of description",
+        "integration of elements"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "미국 의회도서관이 1946년 『기술목록 연구(Studies of Descriptive Cataloging)』에서 내세운 기술 원칙 가운데 두 가지입니다. 「기술의 범위」는 자료를 다른 자료나 다른 판과 구별하는 등 목록이 맡은 기능에 필요한 만큼만 적고, 자료와 말을 아끼자는 원칙입니다. 「요소의 통합」은 한 서지 사항에 관한 정보는 흩어 놓지 말고 한곳에 모아 적자는 원칙입니다. 이 원칙들은 1949년 『기술목록규칙(Rules for Descriptive Cataloging in the Library of Congress)』으로 이어졌습니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "descriptive-cataloging",
+        "isbd-areas",
+        "cataloging-code",
+        "cataloging-levels"
+      ],
+      "sources": [
+        "lc-studies-1946",
+        "swank1947",
+        "foundations"
+      ]
+    },
+    {
+      "id": "cataloging-levels",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/cataloging-levels/",
+      "term": "표준·간략·상세 목록",
+      "en": "Standard, Simplified, and Detailed Cataloging",
+      "aka": [
+        "표준 목록",
+        "간략 목록",
+        "상세 목록",
+        "목록의 등급",
+        "grades of cataloging",
+        "standard cataloging",
+        "simplified cataloging",
+        "detailed cataloging"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "자료의 중요도에 따라 목록을 얼마나 자세히 할지 세 등급으로 나누자는 제안입니다. 앤드루 오스본(Andrew D. Osborn)이 1941년 「목록의 위기(The Crisis in Cataloging)」에서 내놓았습니다. 가운데 등급인 「표준 목록」은 당시 규칙보다 덜 자세하게 하고, 그보다 간략한 등급과 더 상세한 등급을 따로 두자는 생각입니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "cataloging-pragmatism",
+        "descriptive-cataloging",
+        "extent-of-description"
+      ],
+      "sources": [
+        "osborn1941",
+        "foundations"
+      ]
+    },
+    {
+      "id": "cataloging-pragmatism",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/cataloging-pragmatism/",
+      "term": "법규주의·완벽주의·실용주의",
+      "en": "Legalistic, Perfectionistic, and Pragmatic Cataloging",
+      "aka": [
+        "법규주의",
+        "완벽주의",
+        "실용주의",
+        "legalistic",
+        "perfectionistic",
+        "pragmatic",
+        "목록의 위기",
+        "The Crisis in Cataloging"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "앤드루 오스본이 1941년 「목록의 위기」에서 목록작업을 대하는 태도를 나눈 말입니다. 「법규주의」는 모든 경우마다 규칙을 두려는 태도, 「완벽주의」는 처음 목록을 할 때 자료를 단번에 영원히 완벽하게 기술하려는 태도입니다. 오스본은 여기에 자료의 물리적 특징에 매달리는 「서지학적(bibliographical)」 태도까지 넷을 들고, 도서관이 실제로 필요로 하는 바에 맞추어 적고 단순한 규칙으로 일하는 「실용주의」를 지지했습니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "cataloging-levels",
+        "cataloging-code",
+        "extent-of-description"
+      ],
+      "sources": [
+        "osborn1941",
+        "isko-cataloging",
         "foundations"
       ]
     },
@@ -2548,21 +2841,73 @@
       "term": "저자성",
       "en": "Authorship",
       "aka": [
-        "저작자성"
+        "저작자성",
+        "저자성 원칙",
+        "authorship principle"
       ],
       "category": "cataloging",
       "category_name": "목록과 메타데이터",
-      "definition": "어떤 저작의 내용을 만들어 낸 책임이 누구에게 있는가 하는 개념입니다. 목록에서는 저자성이 책임표시를 적고 기본표목이나 저작의 접근점을 정하는 근거가 되어, 「누구의 책인가」로 자료를 찾게 해 줍니다. 단체나 여러 사람이 함께 만든 자료에서 누구를 저자로 볼지는 목록규칙마다 다르게 정해 왔습니다.",
+      "definition": "어떤 저작의 내용을 만들어 낸 책임이 누구에게 있는가 하는 개념입니다. 목록에서는 저자성이 책임표시를 적고 기본표목이나 저작의 접근점을 정하는 근거가 되어, 「누구의 책인가」로 자료를 찾게 해 줍니다. 단체나 여러 사람이 함께 만든 자료에서 누구를 저자로 볼지는 목록규칙마다 다르게 정해 왔습니다. 줄리아 페티는 1936년 논문에서 저자를 밝혀 기입하는 것이 미국 목록가의 첫째 원칙이고, 그보다 더 근본적인 원칙은 같은 저작(문헌단위)을 한 표목 아래 모으는 것이라고 보았습니다. 저자를 기입의 기준으로 삼는 이 원칙을 「저자성 원칙」이라고 합니다(번역 연구실 검토 중인 역어).",
       "example": null,
       "related": [
         "statement-of-responsibility",
         "main-entry",
         "corporate-heading",
-        "pseudonym"
+        "pseudonym",
+        "literary-unit"
       ],
       "sources": [
         "foundations",
-        "rda"
+        "rda",
+        "pettee1936"
+      ]
+    },
+    {
+      "id": "literary-unit",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/literary-unit/",
+      "term": "문헌단위",
+      "en": "Literary Unit",
+      "aka": [
+        "literary unit"
+      ],
+      "category": "cataloging",
+      "category_name": "목록과 메타데이터",
+      "definition": "여러 판·번역·형태로 나와도 같은 내용으로 보아야 하는 하나의 저작을 가리키는 말입니다. 줄리아 페티가 1936년 논문에서, 저자목록은 개별 책을 찾는 데 그치지 않고 한 문헌단위의 모든 판과 형태를 한 표목 아래 모으는 일을 한다고 설명하며 썼습니다. 오늘날의 「저작(work)」 개념, 특히 뒤에 루베츠키가 강조한 저작과 책의 구별에 가까운 생각으로 평가됩니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "wemi",
+        "collative-function",
+        "lubetzky",
+        "bibliographic-family",
+        "authorship"
+      ],
+      "sources": [
+        "pettee1936",
+        "foundations"
+      ]
+    },
+    {
+      "id": "catch-title-entry",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/catch-title-entry/",
+      "term": "catch-title entry",
+      "en": "Catch-title Entry",
+      "aka": [
+        "catchword entry",
+        "catch-word entry",
+        "important-word entry"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "표제의 첫 낱말이 아니라, 표제 안에서 이용자가 기억해 찾을 만한 중요한 낱말을 골라 그 아래 하는 기입입니다. 커터는 이를 표제의 첫 낱말이 아니고 주제를 나타내지도 않는 낱말로 하는 기입이라고 정의했으며, 이용자가 그 낱말로 찾을 법한 경우에 하도록 했습니다. 『Foundations of Cataloging』 번역 연구실에서 아직 역어를 정하지 않아 영어 원어를 표제어로 둡니다.",
+      "example": null,
+      "related": [
+        "entry",
+        "added-entry",
+        "dictionary-catalog"
+      ],
+      "sources": [
+        "cutter1891",
+        "foundations"
       ]
     },
     {
@@ -3073,10 +3418,60 @@
       "related": [
         "controlled-vocabulary",
         "thesaurus",
-        "access-point"
+        "access-point",
+        "subdivision",
+        "specific-entry"
       ],
       "sources": [
         "lcsh"
+      ]
+    },
+    {
+      "id": "subdivision",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/subdivision/",
+      "term": "세구분",
+      "en": "Subdivision",
+      "aka": [
+        "subdivision",
+        "주제명 세목",
+        "subject subdivision"
+      ],
+      "category": "classification",
+      "category_name": "분류와 주제",
+      "definition": "주제명표목 뒤에 붙여 그 주제의 특정한 측면을 나타내는 부분입니다. 미국 의회도서관 주제명표목표(LCSH)는 세부 주제(주제 세구분), 형식(형식 세구분), 시대(시대 세구분), 지역(지리 세구분)을 나타내는 세구분을 둡니다. 단체 이름 뒤에 하위 단체 이름을 붙이는 「부표목」과는 다른 말입니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": "「Korea--History--20th century」에서 「History」와 「20th century」가 세구분입니다. (LCSH 표목의 예)",
+      "related": [
+        "subject-heading",
+        "subheading",
+        "controlled-vocabulary"
+      ],
+      "sources": [
+        "lc-shm-glossary",
+        "lcsh",
+        "foundations"
+      ]
+    },
+    {
+      "id": "specific-entry",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/specific-entry/",
+      "term": "구체적 기입",
+      "en": "Specific Entry",
+      "aka": [
+        "특정 기입",
+        "specific entry"
+      ],
+      "category": "classification",
+      "category_name": "분류와 주제",
+      "definition": "자료를 그 주제를 포함하는 넓은 분류 항목이 아니라, 그 주제를 직접 나타내는 구체적인 주제명 아래 기입하는 원칙입니다. 주제명표목의 기본 원칙으로 꼽힙니다. 커터는 레이디 커스트(Lady Cust)의 『The Cat』을 「동물학」이나 「포유류」가 아니라 「고양이(Cat)」 아래 두라는 예를 들었습니다. 넓은 항목 아래 두는 방식은 「분류 기입(class entry)」이라고 합니다. 표제어는 『Foundations of Cataloging』 번역 연구실에서 검토 중인 역어입니다.",
+      "example": null,
+      "related": [
+        "subject-heading",
+        "dictionary-catalog",
+        "subject-cataloging"
+      ],
+      "sources": [
+        "cutter1891",
+        "foundations"
       ]
     },
     {

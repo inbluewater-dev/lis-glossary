@@ -227,3 +227,30 @@
 - id: isko-work
   name: "Richard P. Smiraglia, 「Work」, ISKO Encyclopedia of Knowledge Organization"
   url: "https://www.isko.org/cyclo/work"
+- id: pettee1936
+  name: "Julia Pettee, 「The Development of Authorship Entry and the Formulation of Authorship Rules as Found in the Anglo-American Code」, Library Quarterly 6(3), 1936, pp. 270–290"
+  url: ""
+- id: osborn1941
+  name: "Andrew D. Osborn, 「The Crisis in Cataloging」, Library Quarterly 11(4), 1941, pp. 393–411"
+  url: ""
+- id: lc-studies-1946
+  name: "Library of Congress, Studies of Descriptive Cataloging: A Report to the Librarian of Congress by the Director of the Processing Department (1946)"
+  url: ""
+- id: swank1947
+  name: "Raynard C. Swank, 「Studies of Descriptive Cataloging」 서평, College & Research Libraries 8(3), 1947, pp. 278–281"
+  url: ""
+- id: lc-card-catalog-faq
+  name: "Library of Congress, Card Catalog: Frequently Asked Questions"
+  url: "https://guides.loc.gov/card-catalog/frequently-asked-questions"
+- id: lc-shm-glossary
+  name: "Library of Congress, Subject Headings Manual — Glossary"
+  url: "https://www.loc.gov/aba/publications/FreeSHM/Glossary.pdf"
+- id: lcri-22-17
+  name: "Library of Congress Rule Interpretations(LCRI) 22.17·22.18A — 개인명의 구별"
+  url: ""
+- id: lc-csb8
+  name: "Library of Congress, Cataloging Service Bulletin no. 8 (1980) — Official Catalog"
+  url: "https://loc.gov/cds/PDFdownloads/csb/CSB_008.pdf"
+- id: isko-cataloging
+  name: "Brian Dobreski, 「Anglo-American Library Cataloging」(2020), ISKO Encyclopedia of Knowledge Organization"
+  url: "https://www.isko.org/cyclo/cataloging"
