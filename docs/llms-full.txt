@@ -1,9 +1,9 @@
 # 문헌정보학 용어사전 (Korean Glossary of Library and Information Science)
 
-> 도서관과 정보에 관한 핵심 용어 169개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.
+> 도서관과 정보에 관한 핵심 용어 170개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.
 
 - 주소: https://inbluewater-dev.github.io/lis-glossary/
-- 판: 1.7 (2026-11-22)
+- 판: 1.7 (2026-12-06)
 - 이용 허락: CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/> — 출처「문헌정보학 용어사전 (https://inbluewater-dev.github.io/lis-glossary/)」를 밝히면 자유롭게 이용 가능
 - 정의는 모두 새로 쓴 문장이며, '근거'는 정의를 쓸 때 기댄 표준·법령·기관 자료입니다.
 - 이 사전의 정의는 AI(Anthropic의 Claude)의 도움을 받아 작성했으며, 별도의 검수 과정에서 연도·법령·기관명 등 사실관계를 근거 자료와 대조했습니다.
@@ -1122,8 +1122,19 @@ MARC를 우리나라 실정에 맞게 만든 서지 데이터 형식입니다. �
 
 기본표목 말고도, 공저자·옮긴이·총서명·다른 표제 등으로도 자료를 찾을 수 있도록 덧붙이는 표목입니다. MARC에서는 7XX 필드(예: 700 개인명 부출표목)에, 총서명 부출은 8XX 필드에 기록합니다.
 
-관련어: 기본표목(main-entry), 분출기입(analytical-entry), 기입(entry), 표목(heading), 접근점(access-point)
+관련어: 기본표목(main-entry), 분출기입(analytical-entry), 기입(entry), 표목(heading), 접근점(access-point), 표목올림지시(tracing)
 근거: Anglo-American Cataloguing Rules, 2nd ed. (AACR2); Library of Congress, MARC 21 Formats <https://www.loc.gov/marc/>
+
+### 표목올림지시 (Tracing)
+
+- 분야: 목록규칙과 표목
+- 주소: https://inbluewater-dev.github.io/lis-glossary/terms/tracing/
+- 다른 이름: Tracings, tracing
+
+카드 목록에서 한 자료를 위해 만드는 여러 표목(부출기입·총서·주제명 등)을 모두 적어 둔 기록으로, 주로 기본기입 카드나 서가목록 카드의 아래쪽에 적었습니다. 사서는 이 기록을 보고 같은 내용의 카드 맨 위에 해당 표목을 하나씩 올려 적어 목록 곳곳에 배열했고, 자료를 뺄 때에는 함께 치워야 할 카드를 찾아내는 길잡이로 썼습니다. 「표목올림지시」는 한국목록규칙 제3판(1983)에서 쓰인 말입니다. 컴퓨터 목록에서는 주로 MARC의 6XX(주제)·7XX(부출)·8XX(총서) 필드가 이 역할을 이어받았습니다.
+
+관련어: 부출표목(added-entry), 기본표목(main-entry), 기입(entry), 표목(heading), 주제명표목(subject-heading), 한국목록규칙(kcr)
+근거: W3C Semantic Web Wiki, 「Library terminology informally explained」 — Tracings <https://www.w3.org/2001/sw/wiki/Library_terminology_informally_explained>; Manitoba Education, 「Cataloguing and Processing: A Resource for School Library Personnel」 — tracing 설명 <https://www.edu.gov.mb.ca/k12/docs/support/catalogue/cataloguing.pdf>; Library of Congress, Understanding MARC Bibliographic, Part III — 6XX·7XX·8XX 필드와 카드 목록의 표목 <https://www.loc.gov/marc/umb/um01to06.html>; 도태현, 「도서관 목록에서 표목의 취급 실태에 관한 연구」, 한국도서관·정보학회지 41(4), 2010 <https://koreascience.kr/article/JAKO201013351026350.pdf>
 
 ### 분출기입 (Analytical Entry / Analytic)
 
@@ -1217,7 +1228,7 @@ MARC를 우리나라 실정에 맞게 만든 서지 데이터 형식입니다. �
 
 한 자료의 목록 기록을 대표하는 주된 표목으로, 보통 그 자료에 가장 큰 책임이 있는 저자를, 저자가 분명하지 않으면 표제를 택합니다. 카드 목록 시절 한 자료를 어느 이름 아래 대표로 배열할지 정하던 개념이며, MARC에서는 1XX 필드(예: 100 개인명)가 이 자리입니다. 우리나라 한국목록규칙 제4판(2003)은 기본표목을 정하지 않는 방식을 택했고, RDA에서는 「저작의 전거형 접근점」 개념이 그 역할을 이어받았습니다.
 
-관련어: 기입(entry), 표목(heading), 부출표목(added-entry), 통일표제(uniform-title), 저자성(authorship), 한국목록규칙(kcr)
+관련어: 기입(entry), 표목(heading), 부출표목(added-entry), 통일표제(uniform-title), 저자성(authorship), 한국목록규칙(kcr), 표목올림지시(tracing)
 근거: International Conference on Cataloguing Principles, Statement of Principles (Paris, 1961); Anglo-American Cataloguing Rules, 2nd ed. (AACR2); Library of Congress, MARC 21 Formats <https://www.loc.gov/marc/>; 도태현, 「도서관 목록에서 표목의 취급 실태에 관한 연구」, 한국도서관·정보학회지 41(4), 2010 <https://koreascience.kr/article/JAKO201013351026350.pdf>; RDA: Resource Description and Access (RDA Toolkit) <https://www.rdatoolkit.org/>
 
 ### 통일표제 (Uniform Title)

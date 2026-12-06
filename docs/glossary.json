@@ -1,10 +1,10 @@
 {
   "name": "문헌정보학 용어사전",
   "name_en": "Korean Glossary of Library and Information Science",
-  "description": "도서관과 정보에 관한 핵심 용어 169개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.",
+  "description": "도서관과 정보에 관한 핵심 용어 170개를 누구나 이해할 수 있는 말로 풀어 쓴 문헌정보학 용어사전입니다. 모든 정의는 새로 썼으며, 각 용어마다 영어 표제어·관련어·근거 자료를 함께 적었습니다.",
   "url": "https://inbluewater-dev.github.io/lis-glossary/",
   "version": "1.7",
-  "updated": "2026-11-22",
+  "updated": "2026-12-06",
   "language": "ko",
   "license": {
     "name": "CC BY 4.0",
@@ -528,6 +528,21 @@
       "id": "noh2015",
       "name": "노지현, 「주제명 데이터를 통해 본 현행 목록의 품질과 과제」, 한국도서관·정보학회지 46(4), 2015, pp. 379–402",
       "url": "https://koreascience.kr/article/JAKO201511758627551.pdf"
+    },
+    {
+      "id": "w3c-library-terms",
+      "name": "W3C Semantic Web Wiki, 「Library terminology informally explained」 — Tracings",
+      "url": "https://www.w3.org/2001/sw/wiki/Library_terminology_informally_explained"
+    },
+    {
+      "id": "manitoba-cataloguing",
+      "name": "Manitoba Education, 「Cataloguing and Processing: A Resource for School Library Personnel」 — tracing 설명",
+      "url": "https://www.edu.gov.mb.ca/k12/docs/support/catalogue/cataloguing.pdf"
+    },
+    {
+      "id": "lc-umb",
+      "name": "Library of Congress, Understanding MARC Bibliographic, Part III — 6XX·7XX·8XX 필드와 카드 목록의 표목",
+      "url": "https://www.loc.gov/marc/umb/um01to06.html"
     }
   ],
   "terms": [
@@ -1945,11 +1960,40 @@
         "analytical-entry",
         "entry",
         "heading",
-        "access-point"
+        "access-point",
+        "tracing"
       ],
       "sources": [
         "aacr2",
         "marc21"
+      ]
+    },
+    {
+      "id": "tracing",
+      "url": "https://inbluewater-dev.github.io/lis-glossary/terms/tracing/",
+      "term": "표목올림지시",
+      "en": "Tracing",
+      "aka": [
+        "Tracings",
+        "tracing"
+      ],
+      "category": "cataloging-rules",
+      "category_name": "목록규칙과 표목",
+      "definition": "카드 목록에서 한 자료를 위해 만드는 여러 표목(부출기입·총서·주제명 등)을 모두 적어 둔 기록으로, 주로 기본기입 카드나 서가목록 카드의 아래쪽에 적었습니다. 사서는 이 기록을 보고 같은 내용의 카드 맨 위에 해당 표목을 하나씩 올려 적어 목록 곳곳에 배열했고, 자료를 뺄 때에는 함께 치워야 할 카드를 찾아내는 길잡이로 썼습니다. 「표목올림지시」는 한국목록규칙 제3판(1983)에서 쓰인 말입니다. 컴퓨터 목록에서는 주로 MARC의 6XX(주제)·7XX(부출)·8XX(총서) 필드가 이 역할을 이어받았습니다.",
+      "example": null,
+      "related": [
+        "added-entry",
+        "main-entry",
+        "entry",
+        "heading",
+        "subject-heading",
+        "kcr"
+      ],
+      "sources": [
+        "w3c-library-terms",
+        "manitoba-cataloguing",
+        "lc-umb",
+        "doh2010"
       ]
     },
     {
@@ -2153,7 +2197,8 @@
         "added-entry",
         "uniform-title",
         "authorship",
-        "kcr"
+        "kcr",
+        "tracing"
       ],
       "sources": [
         "paris-principles",

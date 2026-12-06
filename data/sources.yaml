@@ -278,3 +278,12 @@
 - id: noh2015
   name: "노지현, 「주제명 데이터를 통해 본 현행 목록의 품질과 과제」, 한국도서관·정보학회지 46(4), 2015, pp. 379–402"
   url: "https://koreascience.kr/article/JAKO201511758627551.pdf"
+- id: w3c-library-terms
+  name: "W3C Semantic Web Wiki, 「Library terminology informally explained」 — Tracings"
+  url: "https://www.w3.org/2001/sw/wiki/Library_terminology_informally_explained"
+- id: manitoba-cataloguing
+  name: "Manitoba Education, 「Cataloguing and Processing: A Resource for School Library Personnel」 — tracing 설명"
+  url: "https://www.edu.gov.mb.ca/k12/docs/support/catalogue/cataloguing.pdf"
+- id: lc-umb
+  name: "Library of Congress, Understanding MARC Bibliographic, Part III — 6XX·7XX·8XX 필드와 카드 목록의 표목"
+  url: "https://www.loc.gov/marc/umb/um01to06.html"
